@@ -1,2 +1,42 @@
 body {
-  
+  background:PaleTurquoise;
+  font-family:sans-serif;
+}
+
+header {
+  background:SteelBlue;
+  color:YellowGreen
+}
+
+h1 {
+  text-align:center;
+  font-size:50
+}
+
+a {
+  color:YellowGreen
+}
+
+h2 {
+  font-size:40
+}
+
+p {
+  font-size:20
+}
+
+table {
+  border:1 solid SteelBlue;
+  border-collapse:collapse;
+  background:YellowGreen;
+  color:SteelBlue;
+  font-size:20
+}
+
+td {
+
+}
+
+footer {
+
+}

@@ -1,0 +1,59 @@
+<html>
+    <body style="background:PaleTurquoise;font-family:sans-serif">
+    <title>Достопримечательности в Муроме</title>
+    <header style="background:SteelBlue;color:YellowGreen">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:AN…buPDLcvoYSF7OtKgFQqollNPpxxIUvG7R_YYhzbuPAzM&s=10" width="20px"><h1 style="text-align:center;font-size:50px">Достопримечательности в Муроме</h1>
+        <a href="#Окский парк" style="color:YellowGreen">Окский парк</a>
+        <a href="#Музей «Хлебная горница»" style="color:YellowGreen">Музей «Хлебная горница»</a>
+        <a href="#Былинный камень" style="color:YellowGreen">Былинный камень</a>
+        <a href="#Муромский вантовый мост через Оку" style="color:YellowGreen">Муромский вантовый мост через Оку</a>
+    </header>
+    <main>
+        <h2 id="Окский парк" style="font-size:40px">Окский парк</h2>
+            <p>Чем заняться:</br>Прогуляться по тенистым аллеям</br>С колеса обозрения открываются красивые виды на Оку, монастыри и город</br>Найти памятник Илье Муромцу (установлен в 1999 году). Скульптура высотой 21 метр расположена у смотровой площадки</br>Для детей есть аттракционы</p>
+            <img src="https://proehal.ru/media/sights/murom/okskij-park_04.jpg" width="400px">
+        <h2 id="Музей «Хлебная горница»" style="font-size:40px">Музей «Хлебная горница»</h2>
+            <p style="font-size:20px">Что предлагает:</br>Интерактивные экскурсии (программы «Калачный ряд», «История пряника» и другие)</br>Мастер-классы: можно самому испечь калач или расписать пряник</br>Дегустации и чаепитие с угощениями</br>В музее есть мини-пекарня, где прямо на глазах у гостей готовят выпечку</p>
+            <img src="https://народныемузеи.рф/wp-content/uploads/2023/02/9-Muzey-Hlebnaya-gornitsa--678x381.jpg" width="400px">
+        <h2 id="Былинный камень" style="font-size:40px">Былинный камень</h2>
+            <p style="font-size:20px">Что это: большой валун. На нём высечено лицо былинного богатыря Ильи Муромца и надпись. В ней цитируется «Повесть временных лет»: «В лето 6370 (862)… перьвии насельници в Муроме муром…». Так в одном памятнике соединили городской фольклор и память о древнем поселении</p>
+            <img src="https://avatars.mds.yandex.net/i?id=0af135fd302e4f13ee06499019514f77_l-9029247-images-thumbs&n=13" width="400px">
+        <h2 id="Муромский вантовый мост через Оку" style="font-size:40px">Муромский вантовый мост через Оку</h2>
+            <p style="font-size:20px">Как лучше смотреть: если едете на машине — можно остановиться на обочине у подъезда к мосту (там есть безопасные места для короткой остановки). Если пешком — прогуляйтесь по набережной, оттуда отличный вид снизу вверх</p>
+            <img src="https://www.tn.ru/upload/delight.webpconverter/upload/medialibrary/04d/mosty_dostoprimechatelnosti_podborka_krasivykh_i_neobychnykh_mostov_rossii_10.jpg.webp?172577288279080" width="400px">
+        <table style="border:1px solid SteelBlue;border-collapse:collapse;background:YellowGreen;color:SteelBlue;font-size:20px">
+            <tr>
+                <td style="text-align:center;border:2px solid SteelBlue">Достопримечательность</td>
+                <td style="text-align:center;border:2px solid SteelBlue">адрес</td>
+                <td style="text-align:center;border:2px solid SteelBlue">Часы работы</td>
+                <td style="text-align:center;border:2px solid SteelBlue">Стоимость</td>
+            </tr>
+            <tr>
+                <td style="text-align:center;border:2px solid SteelBlue">Окский парк</td>
+                <td style="text-align:center;border:2px solid SteelBlue">аллея Героев Советского Союза — Муромлян</td>
+                <td style="text-align:center;border:2px solid SteelBlue">ежедневно с 10:00 до 22:00</td>
+                <td style="text-align:center;border:2px solid SteelBlue">-</td>
+            </tr>
+            <tr>
+                <td style="text-align:center;border:2px solid SteelBlue">Музей «Хлебная горница»</td>
+                <td style="text-align:center;border:2px solid SteelBlue">ул. Амосова, 48</td>
+                <td style="text-align:center;border:2px solid SteelBlue">ср–вс с 09:00 до 18:00</td>
+                <td style="text-align:center;border:2px solid SteelBlue">входной билет от 300 рублей</td>
+            </tr>
+            <tr>
+                <td style="text-align:center;border:2px solid SteelBlue">Былинный камень</td>
+                <td style="text-align:center;border:2px solid SteelBlue">Владимирское шоссе, при въезде в Муром со стороны Владимира</td>
+                <td style="text-align:center;border:2px solid SteelBlue">-</td>
+                <td style="text-align:center;border:2px solid SteelBlue">-</td>
+            </tr>
+            <tr>
+                <td style="text-align:center;border:2px solid SteelBlue">Муромский вантовый мост через Оку</td>
+                <td style="text-align:center;border:2px solid SteelBlue">мост пересекает Оку на трассе Р-129 (Владимир — Муром — Арзамас)</td>
+                <td style="text-align:center;border:2px solid SteelBlue">-</td>
+                <td style="text-align:center;border:2px solid SteelBlue">-</td>
+            </tr>
+        </table>
+    </main>
+    <footer style="background:SteelBlue;color:YellowGreen">по возникшим вопросам обращаться:</br>OOOOOOOOOO@OOOO.com</br>+7 (000) 000-00-00</footer>
+    </body>
+</html>

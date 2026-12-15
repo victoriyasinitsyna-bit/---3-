@@ -34,9 +34,11 @@ table {
 }
 
 td {
-
+  text-align:center;
+  border:2 solid SteelBlue
 }
 
 footer {
-
+  background:SteelBlue;
+  color:YellowGreen
 }

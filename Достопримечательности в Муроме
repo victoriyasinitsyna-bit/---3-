@@ -1,4 +1,5 @@
 <html>
+    <link rel="stylesheet" href="style.css">
     <body style="background:PaleTurquoise;font-family:sans-serif">
     <title>Достопримечательности в Муроме</title>
     <header style="background:SteelBlue;color:YellowGreen">
